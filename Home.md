@@ -8,4 +8,12 @@ git fetch origin open-pre-release/hawthorn.azure
 git checkout open-pre-release/hawthorn.azure
 git clean -f -x -d
 paver install_prereqs
+make lms-shell
+paver install_prereqs
+exit
+make studio-shell
+paver install_prereqs
+exit
+make lms-static
+make studio-static
 ```
