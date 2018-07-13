@@ -6,6 +6,6 @@ git remote set-url origin git@github.com:eduNEXT/edx-platform.git
 git remote -v
 git fetch origin open-pre-release/hawthorn.azure
 git checkout open-pre-release/hawthorn.azure
-git clean -f -x
+git clean -f -x -d
 paver install_prereqs
 ```
